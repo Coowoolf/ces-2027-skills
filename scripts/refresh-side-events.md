@@ -1,0 +1,35 @@
+# Daily CES side-event refresh
+
+Run once a day during show season from the repository root. Use the Pacific calendar date. This is a maintainer procedure for an agent with web, repository write and Git access.
+
+## Gather public listings
+
+1. Read `ces-side-events/data/events.json`. Take the inclusive local start-date window from `window` and use `America/Los_Angeles` for timestamp conversion before filtering. For this edition use December 27–January 4 for Bay Area pre-CES, January 4–9 for Las Vegas and January 10–15 for Bay Area post-CES. Include both areas on January 4. Check the Bay Area calendars and search for San Francisco, San Jose and Silicon Valley alongside the Las Vegas searches below.
+2. Browse [Las Vegas](https://luma.com/las-vegas), [CES](https://luma.com/ces), [unofficials](https://luma.com/unofficials), [Agentics](https://luma.com/agentics) and [Synexis](https://luma.com/synexisvc). Follow public pagination through the window. Search lu.ma and luma.com by edition, each date, Las Vegas, party, dinner, mixer, breakfast, demo, meetup and coffee. Check linked calendars and revisit existing RSVP pages for changes. Include the Strip and adjoining convention venues. Exclude unrelated, online-only, canceled and private events.
+3. Read the public event page, including public structured event data. Verify names, host, start and end, venue, admission and ticket tiers. Strip tracking parameters. Never infer an address from a map pin. Respect access limits. Record any missing pages or rate limits in coverage. Preserve earlier verified rows when a fetch fails.
+4. Check [colinyao.com/ces](https://colinyao.com/ces), the author's public selection of CES events. Record only public listing details and admission rules.
+
+## Merge and validate
+
+- Strip trailing path slashes and utm_* parameters before comparing links. Match canonical public event URLs first (exclude shared calendars, organizer pages and `unknown`) to detect reschedules and title changes. For the primary duplicate key use normalized name plus local start date. Decode HTML entities, normalize Unicode with NFKC, case-fold, replace punctuation with spaces and collapse whitespace. Review alternate titles against host, venue and time before merging. Check the public page for conflicting times or admission rules. Keep unresolved pairs separate and report them. Preserve recurring nights. Review collisions manually.
+- Prefer verified Luma facts. Use `luma` for new Luma rows and preserve the original source on matches. Fill gaps from verified supplemental facts only if publicly disclosed. Remove confirmed cancellations and newly private listings. Retain an earlier source when no new facts can be verified.
+- Keep the twelve original string fields nonempty. Add the following derived fields. Use `unknown` for missing values, except that name, date, source, category, location_area and phase must be known. Use English, preserving proper names.
+
+| Field | Validation |
+| --- | --- |
+| name, organizer, venue | Public text only. A city alone is insufficient for venue. |
+| date, time | ISO date in range. Local 24-hour HH:MM, optionally followed by an en dash and end time. Include the end date before the end time when it changes. End must follow start. |
+| start_time_24h | Parse the start from time as HH:MM or use JSON null. Preserve the display text. |
+| alt_names | Optional array of distinct alternate titles from merged listings. |
+| category | Choose the closest existing category or document a new one. |
+| cost | free, paid, invite-only, application or unknown. Explain mixed tiers in notes. |
+| rsvp_url | Public HTTPS event or calendar link without credentials, personal tokens or referrals, or unknown. |
+| source | luma, colinyao.com/ces or community-sheet. Preserve existing attribution on matches. |
+| location_area, phase | Las Vegas with ces-week, or Silicon Valley with pre or post. |
+| notes | Public admission, schedule, location and registration details only, otherwise unknown. |
+
+## Publish the snapshot locally
+
+Sort by date and start_time_24h with unknown times last. Preserve the existing order for ties. Update count, sources, coverage and last_updated in JSON and mirror all top-level fields except `events` in the YAML header of `ces-side-events/data/events.md`. Repeat coverage below the title. Report any README and skill counts in all languages or dates that need updating for the next release. Rebuild the Markdown tables grouped by date, escaping pipes and HTML. Parse JSON again, verify unique keys, compare every table row and review the diff for private content. Report additions, changes, removals, total and gaps. If all sources failed, leave the previous snapshot date intact.
+
+Stage only the two event files. For a changed snapshot use the commit format `Refresh CES side events YYYY-MM-DD (+N added, M updated, K removed)`.
