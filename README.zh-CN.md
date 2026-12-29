@@ -6,7 +6,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4372](https://img.shields.io/badge/Exhibitors-4372-00796B) ![Events 439](https://img.shields.io/badge/Events-439-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
+[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4528](https://img.shields.io/badge/Exhibitors-4528-00796B) ![Events 454](https://img.shields.io/badge/Events-454-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
 
 | 时段 | 技能 | 用途 |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ X-Humanoid **10535** → Noetix **12335** → LimX **12913** → Unitree **13331
 
 **Unitree 在哪？**
 
-**LVCC North Hall #13331**。官方登记名为 [YuShu Technology Co., Ltd.](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013A00001eYtNpQAK)。
+**LVCC North Hall #13331**。官方登记名为 [Unitree Robotics YuShu Technology Co., Ltd.](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013A00001eYtNpQAK)。
 
 **1 月 7 日晚 Venetian 附近有哪些局？推荐三个。**
 
@@ -68,9 +68,9 @@ X-Humanoid **10535** → Noetix **12335** → LimX **12913** → Unitree **13331
 
 ![CES 2027 展商地图](assets/exhibitor-map.jpg)
 
-[4,372 条展商记录](ces-exhibitor-guide/data/exhibitors.md)中，289 条展位或房间号待定（**TBA**），44 家带有 `voice-ai` 标签。[439 场活动](ces-side-events/data/events.md)覆盖拉斯维加斯（364 场）与湾区（75 场）。
+[4,528 条展商记录](ces-exhibitor-guide/data/exhibitors.md)中，21 条展位或房间号待定（**TBA**），45 家带有 `voice-ai` 标签。[454 场活动](ces-side-events/data/events.md)覆盖拉斯维加斯（379 场）与湾区（75 场）。
 
-展商指南根据截至 2026 年 12 月 19 日的公开展商名单整理，并于 2026 年 12 月 28 日与 [CES 官方目录](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)交叉核验。
+指南收录了 2026-12-29 [CES 官方目录](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)中的全部 4,527 家展商，另人工补录了位于 Kyocera 展位内的 Engineered Arts。
 
 活动主要来自 [Luma 公开日历](https://luma.com/ces)与社区整理表。[colinyao.com/ces](https://colinyao.com/ces) 是作者维护的公开 CES 活动精选页。
 

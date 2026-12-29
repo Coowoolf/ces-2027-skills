@@ -13,13 +13,13 @@ description: ラスベガスの CES パーティー、レセプション、夕�
 
 **`exhibitors.json` と `events.json` は全体をコンテキストやメモリに読み込まないでください。** レコード配列より前のヘッダー情報（`edition`、`last_updated`、`sources`、`coverage`）だけを確認します。検索には必ずコマンドラインのフィルターを使い、シェルがない場合はファイル検索や grep ツールで [data/events.md](data/events.md) を検索します。
 
-CES 2027 · 2026-12-28 · 出展者 4,372件 · TBA 289件 · voice-ai 44社 · イベント 439件
+CES 2027 · 2026-12-29 · 出展者 4,373件 · TBA 286件 · voice-ai 45社 · イベント 454件
 
 ## 日付と入場条件の確認
 
 `window` と `timezone` を確認し、相対日付は `America/Los_Angeles` で解釈します。ラスベガスとシリコンバレーは 1 月はともに PST です。まず `location_area` と `phase` で絞ります。ラスベガスは `ces-week`、ベイエリア全域は `pre` か `post` です。両地域とも 1 月 4 日を含みます。結果がなければ収録範囲を説明し、別の夜に差し替えません。
 
-`category` などの基本項目は文字列です。`start_time_24h` は HH:MM 形式の文字列または null、任意の `alt_names` は文字列の配列です。情報源には Luma、colinyao.com/ces、`community-sheet` があり、主催者の最新ページを優先します。
+`category` などの基本項目は文字列です。`start_time_24h` は HH:MM 形式の文字列または null、任意の `alt_names` は文字列の配列です。情報源には Luma、colinyao.com/ces、`community-sheet`、公開イベントページのドメインがあり、主催者の最新ページを優先します。
 
 ```json
 {

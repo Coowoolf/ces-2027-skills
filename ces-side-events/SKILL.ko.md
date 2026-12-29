@@ -13,13 +13,13 @@ description: 라스베이거스의 CES 파티, 리셉션, 만찬과 신청 링�
 
 **`exhibitors.json` 또는 `events.json` 전체를 컨텍스트나 메모리에 읽어 들이지 마세요.** 레코드 배열 앞의 헤더 메타데이터(`edition`, `last_updated`, `sources`, `coverage`)만 확인하세요. 조회 시 항상 명령줄에서 필터링하세요. 셸이 없으면 파일 검색이나 grep 도구로 [data/events.md](data/events.md)를 검색하세요.
 
-CES 2027 · 2026-12-28 · 참가사 4,372건 · TBA 289건 · voice-ai 44개사 · 행사 439건
+CES 2027 · 2026-12-29 · 참가사 4,373건 · TBA 286건 · voice-ai 45개사 · 행사 454건
 
 ## 날짜와 입장 조건 확인
 
 `window`와 `timezone`을 확인하고 상대 날짜는 `America/Los_Angeles` 기준으로 해석하세요. 라스베이거스와 실리콘밸리는 1월에 모두 PST입니다. 먼저 `location_area`와 `phase`로 필터링하세요. 라스베이거스는 `ces-week`, 베이 지역은 `pre` 또는 `post`입니다. 양쪽 모두 1월 4일을 포함합니다. 결과가 없으면 범위를 설명하고 다른 날로 바꾸지 마세요.
 
-`category` 등 기본 필드는 문자열입니다. `start_time_24h`는 HH:MM 문자열 또는 null이며 선택 필드 `alt_names`는 문자열 배열입니다. 출처에는 Luma, colinyao.com/ces, `community-sheet`가 있습니다. 주최 측 최신 페이지를 우선하세요.
+`category` 등 기본 필드는 문자열입니다. `start_time_24h`는 HH:MM 문자열 또는 null이며 선택 필드 `alt_names`는 문자열 배열입니다. 출처에는 Luma, colinyao.com/ces, `community-sheet`, 공개 행사 페이지 도메인이 있습니다. 주최 측 최신 페이지를 우선하세요.
 
 ```json
 {

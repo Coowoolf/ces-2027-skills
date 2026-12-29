@@ -1,6 +1,6 @@
 {
   "edition": 2027,
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "sources": [
     "https://luma.com/las-vegas",
     "https://luma.com/ces",
@@ -9,10 +9,11 @@
     "https://luma.com/agentics",
     "Public Luma event pages linked in rsvp_url",
     "colinyao.com/ces",
-    "CES 2027 After Party & Side Events community sheet (curated by MonteCristo1225)"
+    "CES 2027 After Party & Side Events community sheet (curated by MonteCristo1225)",
+    "Public organizer, ticketing and event listing pages linked in rsvp_url"
   ],
-  "coverage": "439 listings by local start date. Las Vegas has 364 events from January 4–9, 2027. Silicon Valley includes 19 pre-CES and 56 post-CES events across the Bay Area from December 27, 2026 through January 15, 2027. Coverage is partial. Some links lead to calendars or organizer pages.",
-  "count": 439,
+  "coverage": "454 listings by local start date. Las Vegas has 379 events from January 4–9, 2027. Silicon Valley includes 19 pre-CES and 56 post-CES events across the Bay Area from December 27, 2026 through January 15, 2027. Coverage is partial. Some links lead to calendars or organizer pages. One canceled event is flagged in the listings.",
+  "count": 454,
   "timezone": "America/Los_Angeles",
   "window": [
     "2026-12-27",
@@ -382,17 +383,17 @@
     {
       "name": "Drink to the Future with Mike Johns and Jonathan Frenkel",
       "date": "2027-01-04",
-      "time": "unknown",
+      "time": "20:00 – 22:00",
       "venue": "Mandalay Bay",
       "organizer": "Digital Mind State (Mike Johns)",
       "category": "reception",
       "cost": "invite-only",
-      "rsvp_url": "https://luma.com/kmm92720",
+      "rsvp_url": "https://partiful.com/e/DdnfltE3HAOjvwCPVAeV",
       "source": "community-sheet",
-      "notes": "Invitation required",
+      "notes": "Invitation required. Include LinkedIn when applying. Exact location shared after approval.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
-      "start_time_24h": null
+      "start_time_24h": "20:00"
     },
     {
       "name": "Glam Squad at the Akkio Suite",
@@ -770,21 +771,6 @@
       "start_time_24h": "16:30"
     },
     {
-      "name": "TECHXFLUENCER Creator Night @CES 2027",
-      "date": "2027-01-05",
-      "time": "16:30 – 22:00",
-      "venue": "unknown",
-      "organizer": "WeBranding / TECHXFLUENCER",
-      "category": "meetup",
-      "cost": "application",
-      "rsvp_url": "https://partiful.com/e/77FI3jkAETGrne17zgs9",
-      "source": "community-sheet",
-      "notes": "Location shared after registration or confirmation. Application or approval required. Free admission if accepted. RSVP required",
-      "location_area": "Las Vegas",
-      "phase": "ces-week",
-      "start_time_24h": "16:30"
-    },
-    {
       "name": "staaake Opening AI/Tech Power Walk",
       "date": "2027-01-05",
       "time": "17:00 – 18:00",
@@ -888,6 +874,21 @@
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "17:00"
+    },
+    {
+      "name": "TECHXFLUENCER Creator Night @CES 2027",
+      "date": "2027-01-05",
+      "time": "17:30 – 22:00",
+      "venue": "unknown",
+      "organizer": "WeBranding / TECHXFLUENCER",
+      "category": "meetup",
+      "cost": "application",
+      "rsvp_url": "https://partiful.com/e/77FI3jkAETGrne17zgs9",
+      "source": "community-sheet",
+      "notes": "Free with approval. Private outdoor venue disclosed to confirmed guests. Three of 300 places remained at the December 29 check. Confirm the start time as an earlier listing gave 16:30.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "17:30"
     },
     {
       "name": "CES 2027 Founders & Leaders Connect — Early Connect",
@@ -1188,6 +1189,21 @@
       "rsvp_url": "https://cespartylist.com/event/pepcom-digital-experience-2027/",
       "source": "community-sheet",
       "notes": "Media credentials required. Registration required",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "19:00"
+    },
+    {
+      "name": "NOT JUST CES 2027「NEXT AFTER DARK」",
+      "date": "2027-01-05",
+      "time": "19:00 – 23:00",
+      "venue": "unknown",
+      "organizer": "NJA NotJustAgency × 霞光社 ShineGlobal",
+      "category": "party",
+      "cost": "application",
+      "rsvp_url": "https://www.jixiao361.com/activity/activityDetail/2126136262771470336",
+      "source": "jixiao361.com",
+      "notes": "RSVP and approval required. Limited to 100 guests. Price unconfirmed.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "19:00"
@@ -1703,6 +1719,21 @@
       "start_time_24h": "12:30"
     },
     {
+      "name": "PaXini Forum Session 1: Robots Can Walk. Why Can't They Work?",
+      "date": "2027-01-06",
+      "time": "13:00 – 16:00",
+      "venue": "LVCC North Hall, Level 1, Room N103",
+      "organizer": "PaXini",
+      "category": "conference",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/0k7zhq2c",
+      "source": "luma",
+      "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "13:00"
+    },
+    {
       "name": "CES 2027 AI MeetUp: Global Expansion",
       "date": "2027-01-06",
       "time": "13:30 – 18:00",
@@ -1913,6 +1944,21 @@
       "start_time_24h": "16:00"
     },
     {
+      "name": "PaXini Forum Session 2: LLMs Can Talk. Can Embodied AI Deliver?",
+      "date": "2027-01-06",
+      "time": "16:00 – 18:00",
+      "venue": "LVCC North Hall, Level 1, Room N103",
+      "organizer": "PaXini",
+      "category": "conference",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/hnh8gubn",
+      "source": "luma",
+      "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "16:00"
+    },
+    {
       "name": "She Runs It at CES: Make AI Your Colleague, Not Your Competitor",
       "date": "2027-01-06",
       "time": "16:30 – 17:30",
@@ -2006,13 +2052,13 @@
       "name": "Silicon Dragon CES 2027",
       "date": "2027-01-06",
       "time": "17:00 – 19:15",
-      "venue": "Turnberry Towers East, Community Room",
+      "venue": "Turnberry Towers East Community Room, 322 Karen Ave",
       "organizer": "Silicon Dragon Ventures",
       "category": "mixer",
       "cost": "paid",
       "rsvp_url": "https://www.eventbrite.com/e/silicon-dragon-ces-2027-tickets-2004082065406",
       "source": "community-sheet",
-      "notes": "Registration required",
+      "notes": "Tickets $22.53–$157.34. Standard admission about $33.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "17:00"
@@ -2036,13 +2082,13 @@
       "name": "Orbbec CES 2027 Evening Reception",
       "date": "2027-01-06",
       "time": "17:00 – 20:00",
-      "venue": "unknown",
+      "venue": "The Palazzo, private showroom",
       "organizer": "Orbbec",
       "category": "reception",
-      "cost": "free",
-      "rsvp_url": "https://cespartylist.com/",
+      "cost": "application",
+      "rsvp_url": "https://www.orbbec.com/apply-to-join-orbbec-ces-2027-reception/",
       "source": "community-sheet",
-      "notes": "RSVP required. Calendar link. Search by title",
+      "notes": "Free with approval. Choose January 6 or 7 when applying.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "17:00"
@@ -2058,6 +2104,21 @@
       "rsvp_url": "unknown",
       "source": "colinyao.com/ces",
       "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "17:00"
+    },
+    {
+      "name": "Baukunst Tiki Time @ CES",
+      "date": "2027-01-06",
+      "time": "17:00 – 20:00",
+      "venue": "Glitter Gulch Tiki, Downtown",
+      "organizer": "Baukunst",
+      "category": "mixer",
+      "cost": "unknown",
+      "rsvp_url": "https://partiful.com/e/ZEx6QT7aYCqg95C2GolA",
+      "source": "partiful.com",
+      "notes": "RSVP required. Price undisclosed.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "17:00"
@@ -2342,7 +2403,7 @@
       "cost": "paid",
       "rsvp_url": "https://luma.com/3k8ea3ia",
       "source": "community-sheet",
-      "notes": "Location shared after registration or confirmation. Application or approval required",
+      "notes": "Standard $249. Early bird ended December 18. Approval required. Location shared after registration.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "18:00",
@@ -2594,19 +2655,40 @@
       "start_time_24h": "18:30"
     },
     {
+      "name": "PaXini GEEN Networking Night",
+      "date": "2027-01-06",
+      "time": "18:30 – 21:00",
+      "venue": "Echo-Taste & Sound, 1301 S. Main St, Suite 160",
+      "organizer": "PaXini",
+      "category": "mixer",
+      "cost": "application",
+      "rsvp_url": "https://luma.com/baj8mmlx",
+      "source": "community-sheet",
+      "notes": "Free with approval.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "18:30",
+      "alt_names": [
+        "After party: PaXini Physical AI Night"
+      ]
+    },
+    {
       "name": "CES After Hours: 50+ Product Fast Pitches in 100 Minutes",
       "date": "2027-01-06",
       "time": "18:40 – 22:00",
-      "venue": "unknown",
+      "venue": "The STRAT",
       "organizer": "FounderPark, AWS Startup - CMHK",
       "category": "demo",
       "cost": "free",
       "rsvp_url": "https://luma.com/wie4u2qq",
       "source": "luma",
-      "notes": "Approval required. Location shared after registration or confirmation. Free admission if accepted",
+      "notes": "Free with approval.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
-      "start_time_24h": "18:40"
+      "start_time_24h": "18:40",
+      "alt_names": [
+        "Hardwired 30 @ AGI Playground Meetup"
+      ]
     },
     {
       "name": "The Device Files Thought Leadership Series CES 2027 Dinner",
@@ -2879,6 +2961,21 @@
       "start_time_24h": "20:00"
     },
     {
+      "name": "Isla Formosa · TJCCNA Mixer at CES 2027",
+      "date": "2027-01-06",
+      "time": "20:30 – 22:30",
+      "venue": "The Venetian, private room",
+      "organizer": "TJCCNA × TCCGLV",
+      "category": "mixer",
+      "cost": "application",
+      "rsvp_url": "https://partiful.com/e/QChD1MHn1elz3YbfZtRX",
+      "source": "partiful.com",
+      "notes": "Free with approval. Limited to 80 guests.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "20:30"
+    },
+    {
       "name": "Spatial Computing and Physical AI Night at CES 2027",
       "date": "2027-01-06",
       "time": "21:00 – 2027-01-07 00:00",
@@ -3054,21 +3151,6 @@
       "rsvp_url": "https://lbb.clandestine-events.com/ces/events/",
       "source": "community-sheet",
       "notes": "Through 2027-01-08. Check daily hours. By appointment. Calendar link. Search by title",
-      "location_area": "Las Vegas",
-      "phase": "ces-week",
-      "start_time_24h": null
-    },
-    {
-      "name": "PaXini GEEN Networking Night",
-      "date": "2027-01-06",
-      "time": "unknown",
-      "venue": "1301 S. Main St, Suite 160",
-      "organizer": "PaXini",
-      "category": "mixer",
-      "cost": "invite-only",
-      "rsvp_url": "https://www.instagram.com/p/DgeivkwByt5/",
-      "source": "community-sheet",
-      "notes": "Invitation required. Registration required",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": null
@@ -3524,6 +3606,21 @@
       "start_time_24h": "09:30"
     },
     {
+      "name": "PaXini Sensor Destructive Testing & Panel Discussion",
+      "date": "2027-01-07",
+      "time": "09:30 – 11:30",
+      "venue": "LVCC North Hall, Level 1, Room N103",
+      "organizer": "PaXini",
+      "category": "demo",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/iv4rv26i",
+      "source": "luma",
+      "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "09:30"
+    },
+    {
       "name": "The Machine Customer: When AI Enters the Consumer Journey",
       "date": "2027-01-07",
       "time": "09:40 – 12:00",
@@ -3563,7 +3660,7 @@
       "cost": "paid",
       "rsvp_url": "https://luma.com/bayarea-gmuj",
       "source": "luma",
-      "notes": "Approval required. Confirm daily hours. The community sheet lists a 16:30 finish on January 9, Luma lists 15:45.",
+      "notes": "Approval required. Confirm daily hours. The community sheet lists a 16:30 finish on January 9, Luma lists 15:45. Tour days and dinners cost $298 each. Dinners run 18:30–21:30 on January 7 and 8.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "10:00",
@@ -3665,16 +3762,31 @@
       ]
     },
     {
+      "name": "PaXini Tech Debate: Simulation vs. Real-World Data",
+      "date": "2027-01-07",
+      "time": "14:00 – 16:00",
+      "venue": "LVCC North Hall, Level 1, Room N103",
+      "organizer": "PaXini",
+      "category": "conference",
+      "cost": "application",
+      "rsvp_url": "https://luma.com/qyo6rabg",
+      "source": "luma",
+      "notes": "Free with approval. Luma ends at 16:00, the organizer’s poster says 16:30. Confirm before scheduling.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "14:00"
+    },
+    {
       "name": "M-Lab Unplugged 2027: The AI Mobility Lounge",
       "date": "2027-01-07",
       "time": "15:00 – 17:30",
       "venue": "The Las Vegas Country Club",
-      "organizer": "M-Lab",
+      "organizer": "M-Lab × JETRO",
       "category": "meetup",
       "cost": "free",
-      "rsvp_url": "https://cespartylist.com/",
+      "rsvp_url": "https://www.eventbrite.com/e/2003944230137/",
       "source": "community-sheet",
-      "notes": "RSVP required. Calendar link. Search by title",
+      "notes": "Sold out. Free admission.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "15:00"
@@ -3809,10 +3921,13 @@
       "cost": "paid",
       "rsvp_url": "https://www.zeffy.com/en-US/ticketing/cast-connect",
       "source": "community-sheet",
-      "notes": "unknown",
+      "notes": "Early bird $79 before January 3, general $99. Exact venue pending.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
-      "start_time_24h": "16:00"
+      "start_time_24h": "16:00",
+      "alt_names": [
+        "美科之夜"
+      ]
     },
     {
       "name": "CES 2027 First-Timer Meetup",
@@ -3988,17 +4103,20 @@
     {
       "name": "LevelUp: A Night to Elevate Startups",
       "date": "2027-01-07",
-      "time": "17:00 – 20:00",
-      "venue": "WeWork Las Vegas",
+      "time": "17:00 – 19:00",
+      "venue": "Historic Fifth Street School",
       "organizer": "StartUp Vegas",
       "category": "meetup",
       "cost": "free",
-      "rsvp_url": "https://cespartylist.com/event/levelup-a-night-to-elevate-startups-2027/",
+      "rsvp_url": "https://www.meetup.com/startup-vegas/events/312891546/",
       "source": "community-sheet",
-      "notes": "RSVP required",
+      "notes": "Free. Confirm venue and end time with StartUp Vegas. The earlier listing gave WeWork Las Vegas until 20:00.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
-      "start_time_24h": "17:00"
+      "start_time_24h": "17:00",
+      "alt_names": [
+        "LevelUp @ CES: A Night to Elevate StartUps"
+      ]
     },
     {
       "name": "RayNeo in Global Hardware Festival 2027",
@@ -4023,9 +4141,24 @@
       "organizer": "Pegasus Tech Ventures",
       "category": "reception",
       "cost": "paid",
-      "rsvp_url": "https://cespartylist.com/event/startup-world-cup-las-vegas-regional-2027/",
+      "rsvp_url": "https://www.eventbrite.com/e/2002566288677/",
       "source": "community-sheet",
-      "notes": "unknown",
+      "notes": "Tickets $106.49.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "17:00"
+    },
+    {
+      "name": "Orbbec CES 2027 Evening Reception",
+      "date": "2027-01-07",
+      "time": "17:00 – 20:00",
+      "venue": "The Palazzo, private showroom",
+      "organizer": "Orbbec",
+      "category": "reception",
+      "cost": "application",
+      "rsvp_url": "https://www.orbbec.com/apply-to-join-orbbec-ces-2027-reception/",
+      "source": "orbbec.com",
+      "notes": "Free with approval. Choose January 6 or 7 when applying.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "17:00"
@@ -4110,12 +4243,12 @@
       "date": "2027-01-07",
       "time": "17:30 – 21:00",
       "venue": "Caesars Palace, Emperors Ballroom",
-      "organizer": "Global Innovation Forum",
+      "organizer": "Seoul Metropolitan Government / Seoul Business Agency",
       "category": "reception",
       "cost": "invite-only",
-      "rsvp_url": "https://cespartylist.com/event/global-innovation-forum-2027-at-ces/",
+      "rsvp_url": "https://www.eventbrite.com/e/global-innovation-forum-2027-ces-2027-media-vc-only-tickets-2004342276705",
       "source": "community-sheet",
-      "notes": "Media and venture capital only. Invitation required. Free admission if accepted. Registration required",
+      "notes": "Sold out. Free for invited media and venture capital guests only.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "17:30"
@@ -4175,7 +4308,7 @@
       "cost": "free",
       "rsvp_url": "https://cespartylist.com/event/polymath-industry-happy-hour/",
       "source": "colinyao.com/ces",
-      "notes": "RSVP required",
+      "notes": "Canceled by the organizer. Do not schedule.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "18:00"
@@ -4307,13 +4440,16 @@
       "venue": "Top of the World",
       "organizer": "TMTPOST, NextFin.AI, Jany Hejuan Zhao",
       "category": "dinner",
-      "cost": "paid",
+      "cost": "invite-only",
       "rsvp_url": "https://luma.com/CES-2027",
       "source": "luma",
-      "notes": "Approval required",
+      "notes": "Invitation required. Price to be confirmed. The VIP listing shows US$500. The organizer’s Chinese invitation gives no price.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
-      "start_time_24h": "18:00"
+      "start_time_24h": "18:00",
+      "alt_names": [
+        "钛媒体中国创新之夜"
+      ]
     },
     {
       "name": "4247 borderless for CES, Founders talk Night",
@@ -4340,7 +4476,7 @@
       "cost": "invite-only",
       "rsvp_url": "https://cespartylist.com/event/ces-innovation-and-monetization-summit-2027/",
       "source": "community-sheet",
-      "notes": "Application or approval required. Invitation required",
+      "notes": "Invitation required. Part of the same program as Physical AI Meets America’s Top Chains. Avoid double booking.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "18:00"
@@ -4382,10 +4518,10 @@
       "venue": "UNLV Strip View Pavilion",
       "organizer": "MIE Group × UNLV",
       "category": "dinner",
-      "cost": "invite-only",
+      "cost": "paid",
       "rsvp_url": "https://luma.com/PhysicalAIMeetsAmericasTopChains",
       "source": "community-sheet",
-      "notes": "Ticket listed at $249. Application or approval required. Invitation required",
+      "notes": "General admission $249. Invitation or approval required. Same program as CES Innovation & Monetization Summit. Confirm the end time as one listing gives 21:00.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "18:00"
@@ -4787,13 +4923,13 @@
       "name": "SV VIP Club 2027 CES AI Leaders Reception",
       "date": "2027-01-07",
       "time": "20:00 – 22:00",
-      "venue": "Las Vegas Convention Center",
+      "venue": "unknown",
       "organizer": "SV VIP Club",
       "category": "reception",
       "cost": "paid",
       "rsvp_url": "https://luma.com/ihtj3gap",
       "source": "luma",
-      "notes": "unknown",
+      "notes": "Tickets $120 including one drink and snacks. Near LVCC, exact venue pending.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "20:00"
@@ -4857,6 +4993,21 @@
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "21:00"
+    },
+    {
+      "name": "Beyond the Hype: The Future of Physical AI",
+      "date": "2027-01-07",
+      "time": "21:30 – 2027-01-08 01:30",
+      "venue": "Private penthouse on the Strip",
+      "organizer": "unknown",
+      "category": "mixer",
+      "cost": "unknown",
+      "rsvp_url": "https://partiful.com/e/9XINagohe5ZRnPdWHSrR",
+      "source": "partiful.com",
+      "notes": "RSVP required for address. Price undisclosed.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "21:30"
     },
     {
       "name": "techquila by Atmosphere TV",
@@ -5117,16 +5268,19 @@
       "name": "OTTO AI Maker Workshop @ CES 2027",
       "date": "2027-01-08",
       "time": "11:00 – 13:00",
-      "venue": "Las Vegas Convention Center Central Hall",
-      "organizer": "TuyaOpen, Jonathan I TuyaOpen",
+      "venue": "LVCC Central Hall, Tuya booth #23036",
+      "organizer": "TuyaOpen × AWS",
       "category": "conference",
       "cost": "free",
-      "rsvp_url": "https://luma.com/6lkcdkmb",
+      "rsvp_url": "https://www.eventbrite.com/e/tuya-otto-ai-robot-maker-workshop-at-ces-2027-tickets-2006483925434",
       "source": "luma",
-      "notes": "Approval required",
+      "notes": "Sold out. Free with approval and a CES badge. Limited to 20 people. Optional take-home kit $200.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
-      "start_time_24h": "11:00"
+      "start_time_24h": "11:00",
+      "alt_names": [
+        "Tuya OTTO AI Robot Maker Workshop at CES 2027"
+      ]
     },
     {
       "name": "AI Wellness Presents: The Voice of Evidence Network LIVE | CES Week 2027",
@@ -5213,7 +5367,7 @@
       "cost": "paid",
       "rsvp_url": "https://www.eventbrite.com/e/ces-asia-night-2027-business-forum-innovation-gala-tickets-2004110922719",
       "source": "community-sheet",
-      "notes": "unknown",
+      "notes": "Afternoon forum $125. Full day including gala $250.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "13:30"
@@ -5321,7 +5475,37 @@
       "cost": "paid",
       "rsvp_url": "https://www.huodongxing.com/event/9892744393000",
       "source": "community-sheet",
-      "notes": "Location shared after registration or confirmation. Application or approval required",
+      "notes": "Early bird ¥529 through December 31, then ¥660. Approval required. Location shared after registration.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "17:00"
+    },
+    {
+      "name": "SVTR Deal Day · CES 2027",
+      "date": "2027-01-08",
+      "time": "17:00",
+      "venue": "unknown",
+      "organizer": "SVTR 硅谷科技评论",
+      "category": "dinner",
+      "cost": "application",
+      "rsvp_url": "https://svtr.ai/zh/events/ces-2027-las-vegas",
+      "source": "svtr.ai",
+      "notes": "Free with rolling approval. Apply by noon PST on January 7. Networking at 17:00, private founders dinner at 19:00. Venue disclosed after registration.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "17:00"
+    },
+    {
+      "name": "Hardware & Agents Exclusive Founder Gathering",
+      "date": "2027-01-08",
+      "time": "17:00 – 21:00",
+      "venue": "unknown",
+      "organizer": "Photon, Linkloud, Ambi, Nori, Clink",
+      "category": "meetup",
+      "cost": "application",
+      "rsvp_url": "https://confs.ai/events/vegas/hardware-agents-exclusive-founder-gathering-jan-2027",
+      "source": "confs.ai",
+      "notes": "Free with approval or invitation. About 50 guests.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "17:00"
@@ -5427,6 +5611,39 @@
       "rsvp_url": "https://cespartylist.com/event/physical-ai-after-hours-an-evening-with-hardware-builders/",
       "source": "colinyao.com/ces",
       "notes": "Application or approval required. Free admission if accepted",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "18:30"
+    },
+    {
+      "name": "RoboParty Ecosystem Partner Night",
+      "date": "2027-01-08",
+      "time": "18:30 – 20:30",
+      "venue": "unknown",
+      "organizer": "RoboParty",
+      "category": "mixer",
+      "cost": "invite-only",
+      "rsvp_url": "https://luma.com/g9dtepi3",
+      "source": "luma",
+      "notes": "Free by invitation. Venue emailed after approval.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "18:30",
+      "alt_names": [
+        "萝博派对生态伙伴之夜"
+      ]
+    },
+    {
+      "name": "马蹄社品牌全球化私董会｜CES2027 专场 · Las Vegas",
+      "date": "2027-01-08",
+      "time": "18:30 – 21:00",
+      "venue": "unknown",
+      "organizer": "马蹄社 MT Club",
+      "category": "meetup",
+      "cost": "application",
+      "rsvp_url": "https://luma.com/h9hu1h80",
+      "source": "luma",
+      "notes": "Free with approval. Location disclosed after approval.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "18:30"
@@ -5561,10 +5778,13 @@
       "cost": "paid",
       "rsvp_url": "https://luma.com/k9hyypwo",
       "source": "community-sheet",
-      "notes": "Exhibitor applications subject to approval",
+      "notes": "Early bird $88, standard $128. Exhibitor applications subject to approval.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
-      "start_time_24h": "19:00"
+      "start_time_24h": "19:00",
+      "alt_names": [
+        "CES-中美内圈大会"
+      ]
     },
     {
       "name": "CES 2027 Side Event: Tech + Rodeo + Drinks (Japanese attendees)",
@@ -5655,6 +5875,36 @@
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "22:00"
+    },
+    {
+      "name": "PaXini \"Hack Your Reality\" Hackathon Final",
+      "date": "2027-01-08",
+      "time": "unknown",
+      "venue": "LVCC North Hall, Level 1, Room N103",
+      "organizer": "PaXini",
+      "category": "demo",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/f54nxmyy",
+      "source": "luma",
+      "notes": "Confirm hours. Luma lists 09:00–17:00 and PaXini lists 14:00–18:00.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": null
+    },
+    {
+      "name": "中国品牌出海实战日 + TMTPOST Select 全球创新路演 CES 站",
+      "date": "2027-01-08",
+      "time": "unknown",
+      "venue": "LVCC Central Hall, TMTPOST Media Stage #27524",
+      "organizer": "钛媒体 TMTPOST",
+      "category": "conference",
+      "cost": "unknown",
+      "rsvp_url": "https://caifuhao.eastmoney.com/news/20261224220747347128600",
+      "source": "caifuhao.eastmoney.com",
+      "notes": "Daytime program with afternoon pitches. Public announcement with QR registration. Confirm times and pricing. Lunch by invitation only.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": null
     },
     {
       "name": "Escape the Cloud: AI, Health, and Cybersecurity | CES Breakfast",

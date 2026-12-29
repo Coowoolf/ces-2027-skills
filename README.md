@@ -6,7 +6,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4372](https://img.shields.io/badge/Exhibitors-4372-00796B) ![Events 439](https://img.shields.io/badge/Events-439-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
+[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4528](https://img.shields.io/badge/Exhibitors-4528-00796B) ![Events 454](https://img.shields.io/badge/Events-454-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
 
 | When | Skill | What it does |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ X-Humanoid **10535** → Noetix **12335** → LimX **12913** → Unitree **13331
 
 **Where is Unitree?**
 
-**LVCC North Hall #13331**. The official listing is under [YuShu Technology Co., Ltd.](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013A00001eYtNpQAK).
+**LVCC North Hall #13331**. The official listing is under [Unitree Robotics YuShu Technology Co., Ltd.](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013A00001eYtNpQAK).
 
 **What are three options near The Venetian on January 7?**
 
@@ -68,9 +68,9 @@ The first two overlap from **18:30 to 19:00**. Leave the happy hour early if you
 
 ![CES 2027 exhibitor map](assets/exhibitor-map.jpg)
 
-[4,372 exhibitor listings](ces-exhibitor-guide/data/exhibitors.md) include 289 with booth or room numbers **TBA** and 44 tagged `voice-ai`. The [439 events](ces-side-events/data/events.md) cover Las Vegas (364) and the Bay Area (75).
+[4,528 exhibitor listings](ces-exhibitor-guide/data/exhibitors.md) include 21 with booth or room numbers **TBA** and 45 tagged `voice-ai`. The [454 events](ces-side-events/data/events.md) cover Las Vegas (379) and the Bay Area (75).
 
-The guide was compiled from publicly available exhibitor listings as of Dec 19, 2026, cross-checked against the [official CES directory](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm) on Dec 28, 2026.
+The guide includes all 4,527 exhibitors in the [official CES directory](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm) as of 2026-12-29 and one manual entry for Engineered Arts inside Kyocera’s booth.
 
 Events come mainly from public [Luma calendars](https://luma.com/ces) and a community spreadsheet. [colinyao.com/ces](https://colinyao.com/ces) is the author's public selection of CES events.
 

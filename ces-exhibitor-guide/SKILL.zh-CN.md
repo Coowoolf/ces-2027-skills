@@ -13,11 +13,13 @@ description: 查找 CES 展商，按国家或主题筛选展位并规划参观�
 
 **禁止将 `exhibitors.json` 或 `events.json` 整文件读入上下文或内存。** 仅读取记录数组之前的头部元数据（`edition`、`last_updated`、`sources`、`coverage`）。查询一律用命令行过滤。没有 shell 时用文件检索或 grep 工具搜索 [data/exhibitors.md](data/exhibitors.md)。
 
-CES 2027 · 2026-12-28 · 4,372 条展商记录 · 289 条 TBA · 44 家 voice-ai · 439 场活动
+CES 2027 · 2026-12-29 · 4,528 条展商记录 · 21 条 TBA · 45 家 voice-ai · 454 场活动
 
 ## 查找展位
 
-2026-12-19 的名单于 2026-12-28 核验。涉及时效时说明两个日期，以[官方目录](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)为准。
+指南收录了 2026-12-29 [官方目录](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)中的全部 4,527 家展商，另人工补录了位于 Kyocera 展位内的 Engineered Arts。
+
+**追觅（Dreame）在哪里？** CES 官方公开目录未列出追觅。据 [specslib](https://specslib.com/en/news/dreame-ces-2027-return-meeting-room-jd-funding-2026/) 报道，追觅改在 Venetian Expo L3 Murano 3201A 私人会议室预约闭门参展。**媒体报道、非官方目录信息。**
 
 下例中 `category` 为字符串，`tags` 为字符串数组，`profile` 为 CES 官方展商主页 URL。其余字段均为字符串。`unknown` 表示缺失。
 
@@ -25,7 +27,7 @@ CES 2027 · 2026-12-28 · 4,372 条展商记录 · 289 条 TBA · 44 家 voice-a
 {
   "name": "Elevoc Technology",
   "booth": "28549",
-  "venue": "LVCC, North Hall, Grand Lobby and Level 1 Meeting Rooms",
+  "venue": "LVCC, Central Hall",
   "category": "AgTech, Artificial Intelligence, Audio, Lifestyle",
   "country": "China",
   "highlight": "Elevoc Technology develops AI voice and audio technology.",

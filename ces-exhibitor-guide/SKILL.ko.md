@@ -13,11 +13,13 @@ description: CES 참가사를 찾고 국가나 주제별로 부스를 필터링�
 
 **`exhibitors.json` 또는 `events.json` 전체를 컨텍스트나 메모리에 읽어 들이지 마세요.** 레코드 배열 앞의 헤더 메타데이터(`edition`, `last_updated`, `sources`, `coverage`)만 확인하세요. 조회 시 항상 명령줄에서 필터링하세요. 셸이 없으면 파일 검색이나 grep 도구로 [data/exhibitors.md](data/exhibitors.md)를 검색하세요.
 
-CES 2027 · 2026-12-28 · 참가사 4,372건 · TBA 289건 · voice-ai 44개사 · 행사 439건
+CES 2027 · 2026-12-29 · 참가사 4,528건 · TBA 21건 · voice-ai 45개사 · 행사 454건
 
 ## 부스 검색
 
-2026-12-19 명단을 2026-12-28에 대조했습니다. 최신성이 중요하면 두 날짜를 밝히세요. [공식 디렉터리](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)를 우선합니다.
+2026-12-29 기준 [공식 디렉터리](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)에 등재된 4,527개사를 모두 수록하고 Kyocera 부스 내의 Engineered Arts를 별도로 추가했습니다.
+
+**Dreame(追觅)는 어디에 있나요?** CES 공식 공개 명단에는 없습니다. [specslib](https://specslib.com/en/news/dreame-ces-2027-return-meeting-room-jd-funding-2026/) 보도에 따르면 Venetian Expo 3층 Murano 3201A에서 예약제로 비공개 미팅을 진행합니다. 언론 보도이며 공식 명단에서 확인된 정보는 아닙니다.
 
 아래 예에서 `category`는 문자열, `tags`는 문자열 배열, `profile`은 CES 공식 참가사 페이지 URL입니다. 나머지는 문자열이며 `unknown`은 결측값입니다.
 
@@ -25,7 +27,7 @@ CES 2027 · 2026-12-28 · 참가사 4,372건 · TBA 289건 · voice-ai 44개사 
 {
   "name": "Elevoc Technology",
   "booth": "28549",
-  "venue": "LVCC, North Hall, Grand Lobby and Level 1 Meeting Rooms",
+  "venue": "LVCC, Central Hall",
   "category": "AgTech, Artificial Intelligence, Audio, Lifestyle",
   "country": "China",
   "highlight": "Elevoc Technology develops AI voice and audio technology.",

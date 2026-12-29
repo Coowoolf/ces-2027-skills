@@ -13,11 +13,13 @@ Resolve every `data/` path from the directory containing this SKILL.md, regardle
 
 **Never read all of `exhibitors.json` or `events.json` into context or memory.** Inspect only header metadata before the record array (`edition`, `last_updated`, `sources`, `coverage`). Always filter records on the command line. Without a shell, use file search or a grep tool on [data/exhibitors.md](data/exhibitors.md).
 
-CES 2027 · 2026-12-28 · 4,372 exhibitors · 289 TBA · 44 voice-ai · 439 events
+CES 2027 · 2026-12-29 · 4,528 exhibitors · 21 TBA · 45 voice-ai · 454 events
 
 ## Find a booth
 
-The 2026-12-19 listings were checked on 2026-12-28. Give both dates when freshness matters. The [official directory](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm) takes precedence.
+The guide includes all 4,527 exhibitors in the [official directory](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm) as of 2026-12-29 and one manual entry for Engineered Arts inside Kyocera’s booth.
+
+**Where is Dreame?** Dreame is absent from the public CES directory. [specslib](https://specslib.com/en/news/dreame-ces-2027-return-meeting-room-jd-funding-2026/) reports private, appointment-only meetings in Murano 3201A, Venetian Expo Level 3. This is a media report. The official directory does not confirm the room.
 
 In this record, `category` is a string, `tags` an array of strings and `profile` the official CES profile URL. Other fields are strings. Treat `unknown` as missing.
 
@@ -25,7 +27,7 @@ In this record, `category` is a string, `tags` an array of strings and `profile`
 {
   "name": "Elevoc Technology",
   "booth": "28549",
-  "venue": "LVCC, North Hall, Grand Lobby and Level 1 Meeting Rooms",
+  "venue": "LVCC, Central Hall",
   "category": "AgTech, Artificial Intelligence, Audio, Lifestyle",
   "country": "China",
   "highlight": "Elevoc Technology develops AI voice and audio technology.",

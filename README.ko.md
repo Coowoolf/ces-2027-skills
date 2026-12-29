@@ -6,7 +6,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4372](https://img.shields.io/badge/Exhibitors-4372-00796B) ![Events 439](https://img.shields.io/badge/Events-439-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
+[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4528](https://img.shields.io/badge/Exhibitors-4528-00796B) ![Events 454](https://img.shields.io/badge/Events-454-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
 
 | 시간대 | 스킬 | 기능 |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ X-Humanoid **10535** → Noetix **12335** → LimX **12913** → Unitree **13331
 
 **Unitree는 어디에 있나요?**
 
-**LVCC North Hall #13331**입니다. 공식 등록명은 [YuShu Technology Co., Ltd.](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013A00001eYtNpQAK)입니다.
+**LVCC North Hall #13331**입니다. 공식 등록명은 [Unitree Robotics YuShu Technology Co., Ltd.](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013A00001eYtNpQAK)입니다.
 
 **1월 7일 저녁 베네시안 근처 행사 세 곳을 추천해 주세요.**
 
@@ -68,9 +68,9 @@ X-Humanoid **10535** → Noetix **12335** → LimX **12913** → Unitree **13331
 
 ![CES 2027 참가사 지도](assets/exhibitor-map.jpg)
 
-[참가사 4,372건](ces-exhibitor-guide/data/exhibitors.md) 중 부스나 방 번호가 미정(**TBA**)인 항목은 289건이며 `voice-ai` 태그가 붙은 곳은 44개사입니다. [행사 439건](ces-side-events/data/events.md)은 라스베이거스 364건과 베이 지역 75건입니다.
+[참가사 4,528건](ces-exhibitor-guide/data/exhibitors.md) 중 부스나 방 번호가 미정(**TBA**)인 항목은 21건이며 `voice-ai` 태그가 붙은 곳은 45개사입니다. [행사 454건](ces-side-events/data/events.md)은 라스베이거스 379건과 베이 지역 75건입니다.
 
-2026년 12월 19일 기준 공개 참가사 명단을 정리하고 2026년 12월 28일 [CES 공식 디렉터리](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)와 대조했습니다.
+2026-12-29 기준 [CES 공식 디렉터리](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)에 등재된 4,527개사를 모두 수록하고 Kyocera 부스 내의 Engineered Arts를 별도로 추가했습니다.
 
 행사는 주로 [Luma 공개 캘린더](https://luma.com/ces)와 커뮤니티 정리표에서 수집했습니다. [colinyao.com/ces](https://colinyao.com/ces)는 작성자가 선별해 관리하는 공개 CES 행사 페이지입니다.
 

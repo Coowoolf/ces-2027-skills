@@ -13,13 +13,13 @@ Resolve every `data/` path from the directory containing this SKILL.md, regardle
 
 **Never read all of `exhibitors.json` or `events.json` into context or memory.** Inspect only header metadata before the record array (`edition`, `last_updated`, `sources`, `coverage`). Always filter records on the command line. Without a shell, use file search or a grep tool on [data/events.md](data/events.md).
 
-CES 2027 · 2026-12-28 · 4,372 exhibitors · 289 TBA · 44 voice-ai · 439 events
+CES 2027 · 2026-12-29 · 4,373 exhibitors · 286 TBA · 45 voice-ai · 454 events
 
 ## Check dates and admission
 
 Check `window` and `timezone`. Resolve relative dates in `America/Los_Angeles`. Las Vegas and Silicon Valley both use PST in January. Filter by `location_area` and `phase` first. Las Vegas uses `ces-week`, the wider Bay Area uses `pre` or `post`. Both include January 4. Explain gaps without substituting a different night.
 
-`category` and other base fields are strings. `start_time_24h` is an HH:MM string or null. Optional `alt_names` is an array of strings. Sources include Luma, colinyao.com/ces and `community-sheet`. The organizer's current page takes precedence.
+`category` and other base fields are strings. `start_time_24h` is an HH:MM string or null. Optional `alt_names` is an array of strings. Sources include Luma, colinyao.com/ces, `community-sheet` and public listing domains. The organizer's current page takes precedence.
 
 ```json
 {

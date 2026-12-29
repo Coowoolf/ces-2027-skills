@@ -13,13 +13,13 @@ description: 查找拉斯维加斯 CES 派对、酒会、晚宴与报名链接�
 
 **禁止将 `exhibitors.json` 或 `events.json` 整文件读入上下文或内存。** 仅读取记录数组之前的头部元数据（`edition`、`last_updated`、`sources`、`coverage`）。查询一律用命令行过滤。没有 shell 时用文件检索或 grep 工具搜索 [data/events.md](data/events.md)。
 
-CES 2027 · 2026-12-28 · 4,372 条展商记录 · 289 条 TBA · 44 家 voice-ai · 439 场活动
+CES 2027 · 2026-12-29 · 4,373 条展商记录 · 286 条 TBA · 45 家 voice-ai · 454 场活动
 
 ## 核对日期与入场条件
 
 查看 `window` 和 `timezone`，按 `America/Los_Angeles` 解析相对日期。拉斯维加斯与硅谷 1 月均为 PST。先筛选 `location_area` 和 `phase`。拉斯维加斯用 `ces-week`，硅谷及湾区用 `pre` 或 `post`。两地均含 1 月 4 日。无结果时说明覆盖缺口，不擅自替换日期。
 
-`category` 等基础字段均为字符串。`start_time_24h` 是 HH:MM 字符串或 null。可选的 `alt_names` 是字符串数组。来源包括 Luma、colinyao.com/ces 和 `community-sheet`。以主办方最新页面为准。
+`category` 等基础字段均为字符串。`start_time_24h` 是 HH:MM 字符串或 null。可选的 `alt_names` 是字符串数组。来源包括 Luma、colinyao.com/ces、`community-sheet` 及公开活动页域名。以主办方最新页面为准。
 
 ```json
 {
