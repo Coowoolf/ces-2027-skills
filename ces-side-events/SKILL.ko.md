@@ -13,7 +13,7 @@ description: 라스베이거스의 CES 파티, 리셉션, 만찬과 신청 링�
 
 **`exhibitors.json` 또는 `events.json` 전체를 컨텍스트나 메모리에 읽어 들이지 마세요.** 레코드 배열 앞의 헤더 메타데이터(`edition`, `last_updated`, `sources`, `coverage`)만 확인하세요. 조회 시 항상 명령줄에서 필터링하세요. 셸이 없으면 파일 검색이나 grep 도구로 [data/events.md](data/events.md)를 검색하세요.
 
-CES 2027 · 2026-12-29 · 참가사 4,528건 · TBA 21건 · voice-ai 45개사 · 행사 463건
+CES 2027 · 2026-12-29 · 참가사 4,528건 · TBA 21건 · voice-ai 45개사 · 행사 462건
 
 ## 날짜와 입장 조건 확인
 

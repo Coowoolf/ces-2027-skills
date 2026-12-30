@@ -12,8 +12,8 @@
     "CES 2027 After Party & Side Events community sheet (curated by MonteCristo1225)",
     "Public organizer, ticketing and event listing pages linked in rsvp_url"
   ],
-  "coverage": "463 listings by local start date. Las Vegas has 388 events from January 4–9, 2027. Silicon Valley includes 19 pre-CES and 56 post-CES events across the Bay Area from December 27, 2026 through January 15, 2027. Coverage is partial. Some links lead to calendars or organizer pages.",
-  "count": 463,
+  "coverage": "462 listings by local start date. Las Vegas has 388 events from January 4–9, 2027. Silicon Valley includes 19 pre-CES and 55 post-CES events across the Bay Area from December 27, 2026 through January 15, 2027. Coverage is partial. Some links lead to calendars or organizer pages.",
+  "count": 462,
   "timezone": "America/Los_Angeles",
   "window": [
     "2026-12-27",
@@ -6894,25 +6894,13 @@
       "cost": "free",
       "rsvp_url": "https://luma.com/durable-ai-january",
       "source": "community-sheet",
-      "notes": "unknown",
+      "notes": "San Francisco. Location shared after registration or confirmation. Calendar link. Search by title. Also listed by co-host Temporal: https://luma.com/temporalio. Merged duplicate listing; Durable AI's own page authoritative.",
       "location_area": "Silicon Valley",
       "phase": "post",
-      "start_time_24h": "17:30"
-    },
-    {
-      "name": "Durable AI Meetup (January Edition) — Temporal",
-      "date": "2027-01-14",
-      "time": "17:30 – 20:00",
-      "venue": "unknown",
-      "organizer": "Temporal × WorkOS × Bond AI",
-      "category": "meetup",
-      "cost": "free",
-      "rsvp_url": "https://luma.com/temporalio",
-      "source": "community-sheet",
-      "notes": "San Francisco. Location shared after registration or confirmation. Calendar link. Search by title",
-      "location_area": "Silicon Valley",
-      "phase": "post",
-      "start_time_24h": "17:30"
+      "start_time_24h": "17:30",
+      "alt_names": [
+        "Durable AI Meetup (January Edition) — Temporal"
+      ]
     },
     {
       "name": "Agentic AI Hackathon (TatianaSF)",

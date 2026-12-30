@@ -2,15 +2,15 @@
 edition: 2027
 last_updated: 2026-12-30
 sources: ["https://luma.com/las-vegas", "https://luma.com/ces", "https://luma.com/unofficials", "https://luma.com/synexisvc", "https://luma.com/agentics", "Public Luma event pages linked in rsvp_url", "colinyao.com/ces", "CES 2027 After Party & Side Events community sheet (curated by MonteCristo1225)", "Public organizer, ticketing and event listing pages linked in rsvp_url"]
-coverage: "463 listings by local start date. Las Vegas has 388 events from January 4–9, 2027. Silicon Valley includes 19 pre-CES and 56 post-CES events across the Bay Area from December 27, 2026 through January 15, 2027. Coverage is partial. Some links lead to calendars or organizer pages."
-count: 463
+coverage: "462 listings by local start date. Las Vegas has 388 events from January 4–9, 2027. Silicon Valley includes 19 pre-CES and 55 post-CES events across the Bay Area from December 27, 2026 through January 15, 2027. Coverage is partial. Some links lead to calendars or organizer pages."
+count: 462
 timezone: "America/Los_Angeles"
 window: ["2026-12-27", "2027-01-15"]
 ---
 
 # CES 2027 Events
 
-463 listings by local start date. Las Vegas has 388 events from January 4–9, 2027. Silicon Valley includes 19 pre-CES and 56 post-CES events across the Bay Area from December 27, 2026 through January 15, 2027. Coverage is partial. Some links lead to calendars or organizer pages.
+462 listings by local start date. Las Vegas has 388 events from January 4–9, 2027. Silicon Valley includes 19 pre-CES and 55 post-CES events across the Bay Area from December 27, 2026 through January 15, 2027. Coverage is partial. Some links lead to calendars or organizer pages.
 
 All times are Pacific. Later end dates are explicit. Unknown means unverified. Check ticket tiers, daily hours and entry rules with the organizer.
 
@@ -553,8 +553,7 @@ All times are Pacific. Later end dates are explicit. Unknown means unverified. C
 | 3rd Annual AI Infra Innovation Night — Reinforcement Learning | 2027-01-14 | 16:30 – 20:30 | unknown | OpenStages | meetup | free | https://luma.com/openst-an10 | community-sheet | Palo Alto. Location shared after registration or confirmation. RSVP required | Silicon Valley | post | 16:30 | — |
 | AI &amp; Tech Networking / Startup Pitch Night in Palo Alto | 2027-01-14 | 17:00 – 20:00 | JOE &amp; THE JUICE 508 University Ave, Palo Alto | Startup Valley | mixer | paid | https://www.eventbrite.com/e/ai-tech-networking-event-in-palo-alto-by-startup-valley-tickets-2003703584359 | community-sheet | Application or approval required | Silicon Valley | post | 17:00 | — |
 | JPM 2027: You Can See Everything (at the Bench)… But Can You? | 2027-01-14 | 17:00 – 20:30 | Hanwha AI Center, Union Square, San Francisco | Augmentiv Labs | meetup | free | https://luma.com/l7knu2ud | community-sheet | unknown | Silicon Valley | post | 17:00 | — |
-| Durable AI Meetup (January Edition) | 2027-01-14 | 17:30 – 20:00 | Union Square area, San Francisco | Temporal / WorkOS / Box | meetup | free | https://luma.com/durable-ai-january | community-sheet | unknown | Silicon Valley | post | 17:30 | — |
-| Durable AI Meetup (January Edition) — Temporal | 2027-01-14 | 17:30 – 20:00 | unknown | Temporal × WorkOS × Bond AI | meetup | free | https://luma.com/temporalio | community-sheet | San Francisco. Location shared after registration or confirmation. Calendar link. Search by title | Silicon Valley | post | 17:30 | — |
+| Durable AI Meetup (January Edition) | 2027-01-14 | 17:30 – 20:00 | Union Square area, San Francisco | Temporal / WorkOS / Box | meetup | free | https://luma.com/durable-ai-january | community-sheet | San Francisco. Location shared after registration or confirmation. Calendar link. Search by title. Also listed by co-host Temporal: https://luma.com/temporalio. Merged duplicate listing; Durable AI's own page authoritative. | Silicon Valley | post | 17:30 | Durable AI Meetup (January Edition) — Temporal |
 | Agentic AI Hackathon (TatianaSF) | 2027-01-14 | 17:30 – 21:00 | Humanmade, SoMa, San Francisco | TatianaSF | meetup | application | https://luma.com/tatianasf | community-sheet | Application or approval required. Free admission if accepted | Silicon Valley | post | 17:30 | — |
 | Bring Your Task: AI Automation Workshop | 2027-01-14 | 18:00 – 19:30 | AI Start Academy, 1769 15th St, San Francisco | AI START Academy | conference | free | https://luma.com/zee9341s | community-sheet | unknown | Silicon Valley | post | 18:00 | — |
 | CISO Private Dinner \| Palo Alto | 2027-01-14 | 18:00 – 20:30 | ROOH Palo Alto | Open Future Forum × Agentic Fabriq | dinner | application | https://luma.com/5je3fp2y | community-sheet | Application or approval required. Free admission if accepted | Silicon Valley | post | 18:00 | — |

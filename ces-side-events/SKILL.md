@@ -13,7 +13,7 @@ Resolve every `data/` path from the directory containing this SKILL.md, regardle
 
 **Never read all of `exhibitors.json` or `events.json` into context or memory.** Inspect only header metadata before the record array (`edition`, `last_updated`, `sources`, `coverage`). Always filter records on the command line. Without a shell, use file search or a grep tool on [data/events.md](data/events.md).
 
-CES 2027 · 2026-12-29 · 4,528 exhibitors · 21 TBA · 45 voice-ai · 463 events
+CES 2027 · 2026-12-29 · 4,528 exhibitors · 21 TBA · 45 voice-ai · 462 events
 
 ## Check dates and admission
 

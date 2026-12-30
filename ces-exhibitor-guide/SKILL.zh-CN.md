@@ -13,7 +13,7 @@ description: 查找 CES 展商，按国家或主题筛选展位并规划参观�
 
 **禁止将 `exhibitors.json` 或 `events.json` 整文件读入上下文或内存。** 仅读取记录数组之前的头部元数据（`edition`、`last_updated`、`sources`、`coverage`）。查询一律用命令行过滤。没有 shell 时用文件检索或 grep 工具搜索 [data/exhibitors.md](data/exhibitors.md)。
 
-CES 2027 · 2026-12-29 · 4,528 条展商记录 · 21 条 TBA · 45 家 voice-ai · 463 场活动
+CES 2027 · 2026-12-29 · 4,528 条展商记录 · 21 条 TBA · 45 家 voice-ai · 462 场活动
 
 ## 查找展位
 
