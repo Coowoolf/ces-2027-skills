@@ -13,7 +13,7 @@ description: ラスベガスの CES パーティー、レセプション、夕�
 
 **`exhibitors.json` と `events.json` は全体をコンテキストやメモリに読み込まないでください。** レコード配列より前のヘッダー情報（`edition`、`last_updated`、`sources`、`coverage`）だけを確認します。検索には必ずコマンドラインのフィルターを使い、シェルがない場合はファイル検索や grep ツールで [data/events.md](data/events.md) を検索します。
 
-CES 2027 · 2026-12-29 · 出展者 4,528件 · TBA 21件 · voice-ai 45社 · イベント 468件
+CES 2027 · 2026-12-29 · 出展者 4,528件 · TBA 21件 · voice-ai 45社 · イベント 463件
 
 ## 日付と入場条件の確認
 

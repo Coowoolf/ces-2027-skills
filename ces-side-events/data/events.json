@@ -12,8 +12,8 @@
     "CES 2027 After Party & Side Events community sheet (curated by MonteCristo1225)",
     "Public organizer, ticketing and event listing pages linked in rsvp_url"
   ],
-  "coverage": "468 listings by local start date. Las Vegas has 393 events from January 4–9, 2027. Silicon Valley includes 19 pre-CES and 56 post-CES events across the Bay Area from December 27, 2026 through January 15, 2027. Coverage is partial. Some links lead to calendars or organizer pages.",
-  "count": 468,
+  "coverage": "463 listings by local start date. Las Vegas has 388 events from January 4–9, 2027. Silicon Valley includes 19 pre-CES and 56 post-CES events across the Bay Area from December 27, 2026 through January 15, 2027. Coverage is partial. Some links lead to calendars or organizer pages.",
+  "count": 463,
   "timezone": "America/Los_Angeles",
   "window": [
     "2026-12-27",
@@ -855,10 +855,13 @@
       "cost": "free",
       "rsvp_url": "https://luma.com/npr47umu",
       "source": "luma",
-      "notes": "Approval required",
+      "notes": "Approval required. Location shared after registration or confirmation. RSVP required. Secondary listing at https://cespartylist.com/event/ces-tech-pre-mixer/ Merged duplicate listing (community spreadsheet); Luma listing authoritative.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
-      "start_time_24h": "17:00"
+      "start_time_24h": "17:00",
+      "alt_names": [
+        "CES Tech Pre-Mixer"
+      ]
     },
     {
       "name": "WPP Welcome Reception at CES 2027",
@@ -900,25 +903,13 @@
       "cost": "free",
       "rsvp_url": "https://luma.com/mgn28yin",
       "source": "luma",
-      "notes": "Approval required, Waitlist, Sold out",
+      "notes": "Approval required, Waitlist, Sold out. Location shared after registration or confirmation. Food or drinks at own expense. Also listed at https://lbb.clandestine-events.com/ces/events/ (search by title). Merged duplicate listing (community spreadsheet); Luma listing authoritative.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
-      "start_time_24h": "17:30"
-    },
-    {
-      "name": "Founders & Leaders Connect: Early Connect",
-      "date": "2027-01-05",
-      "time": "17:30 – 18:30",
-      "venue": "unknown",
-      "organizer": "Rahul Patel",
-      "category": "coffee",
-      "cost": "application",
-      "rsvp_url": "https://lbb.clandestine-events.com/ces/events/",
-      "source": "community-sheet",
-      "notes": "Location shared after registration or confirmation. Application or approval required. Free admission if accepted. Food or drinks at own expense. Calendar link. Search by title",
-      "location_area": "Las Vegas",
-      "phase": "ces-week",
-      "start_time_24h": "17:30"
+      "start_time_24h": "17:30",
+      "alt_names": [
+        "Founders & Leaders Connect: Early Connect"
+      ]
     },
     {
       "name": "ADWEEK House Sunset Cocktails with adMarketplace",
@@ -949,21 +940,6 @@
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "17:30"
-    },
-    {
-      "name": "CES Tech Pre-Mixer",
-      "date": "2027-01-05",
-      "time": "18:00 – 20:00",
-      "venue": "unknown",
-      "organizer": "Crazy Startup Guy and unofficials.club",
-      "category": "mixer",
-      "cost": "application",
-      "rsvp_url": "https://cespartylist.com/event/ces-tech-pre-mixer/",
-      "source": "community-sheet",
-      "notes": "Location shared after registration or confirmation. Application or approval required. Free admission if accepted. RSVP required",
-      "location_area": "Las Vegas",
-      "phase": "ces-week",
-      "start_time_24h": "18:00"
     },
     {
       "name": "DPAA CES Industry Kickoff Dinner",
@@ -2409,21 +2385,6 @@
       "start_time_24h": "18:00"
     },
     {
-      "name": "Physical AI × Hardware Founders Mixer",
-      "date": "2027-01-06",
-      "time": "18:00 – 21:00",
-      "venue": "unknown",
-      "organizer": "Embodied Collective / Stoody AI",
-      "category": "mixer",
-      "cost": "application",
-      "rsvp_url": "https://lbb.clandestine-events.com/ces/events/",
-      "source": "community-sheet",
-      "notes": "Location shared after registration or confirmation. Application or approval required. Calendar link. Search by title",
-      "location_area": "Las Vegas",
-      "phase": "ces-week",
-      "start_time_24h": "18:00"
-    },
-    {
       "name": "Physical AI × Hardware Founders Mixer @ CES 2027",
       "date": "2027-01-06",
       "time": "18:00 – 21:00",
@@ -2433,10 +2394,13 @@
       "cost": "paid",
       "rsvp_url": "https://luma.com/embodied-hgei",
       "source": "luma",
-      "notes": "Approval required",
+      "notes": "Approval required. Location shared after registration or confirmation. Also listed at https://lbb.clandestine-events.com/ces/events/ (search by title). Merged duplicate listing (community spreadsheet); Luma listing authoritative.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
-      "start_time_24h": "18:00"
+      "start_time_24h": "18:00",
+      "alt_names": [
+        "Physical AI × Hardware Founders Mixer"
+      ]
     },
     {
       "name": "ShowStoppers at CES 2027",
@@ -2496,10 +2460,13 @@
       "cost": "free",
       "rsvp_url": "https://luma.com/cespremium",
       "source": "luma",
-      "notes": "Approval required",
+      "notes": "Approval required. Location shared after registration or confirmation. Also listed at https://lbb.clandestine-events.com/ces/events/ (search by title). Merged duplicate listing (community spreadsheet); Luma listing authoritative.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
-      "start_time_24h": "18:00"
+      "start_time_24h": "18:00",
+      "alt_names": [
+        "Synexis Premium Investor Dinner"
+      ]
     },
     {
       "name": "Sigma Connectivity Mixer 2027",
@@ -2512,21 +2479,6 @@
       "rsvp_url": "https://cespartylist.com/",
       "source": "community-sheet",
       "notes": "Application or approval required. Free admission if accepted. RSVP required. Calendar link. Search by title",
-      "location_area": "Las Vegas",
-      "phase": "ces-week",
-      "start_time_24h": "18:00"
-    },
-    {
-      "name": "Synexis Premium Investor Dinner",
-      "date": "2027-01-06",
-      "time": "18:00 – 22:00",
-      "venue": "unknown",
-      "organizer": "Synexis",
-      "category": "dinner",
-      "cost": "application",
-      "rsvp_url": "https://lbb.clandestine-events.com/ces/events/",
-      "source": "community-sheet",
-      "notes": "Location shared after registration or confirmation. Application or approval required. Calendar link. Search by title",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "18:00"
@@ -5268,21 +5220,6 @@
       "start_time_24h": "07:00"
     },
     {
-      "name": "Physical & Digital Breakfast @ CES 2027 (Friday)",
-      "date": "2027-01-08",
-      "time": "08:00 – 10:00",
-      "venue": "unknown",
-      "organizer": "intent、SEACOMP、Acorn",
-      "category": "breakfast",
-      "cost": "application",
-      "rsvp_url": "https://whogoes.co/blog/ces-2027-side-events",
-      "source": "community-sheet",
-      "notes": "Location shared after registration or confirmation. Application or approval required. Free admission if accepted. Calendar link. Search by title",
-      "location_area": "Las Vegas",
-      "phase": "ces-week",
-      "start_time_24h": "08:00"
-    },
-    {
       "name": "Physical & Digital Breakfast @ CES2027 (Friday)",
       "date": "2027-01-08",
       "time": "08:00 – 10:00",
@@ -5292,10 +5229,13 @@
       "cost": "free",
       "rsvp_url": "https://luma.com/ci9v7d63",
       "source": "luma",
-      "notes": "Approval required",
+      "notes": "Approval required. Location shared after registration or confirmation. Also listed at https://whogoes.co/blog/ces-2027-side-events (search by title). Merged duplicate listing (community spreadsheet); Luma listing authoritative.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
-      "start_time_24h": "08:00"
+      "start_time_24h": "08:00",
+      "alt_names": [
+        "Physical & Digital Breakfast @ CES 2027 (Friday)"
+      ]
     },
     {
       "name": "AI for Business Owners @CES: Protect Data. Automate Work.",

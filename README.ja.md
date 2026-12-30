@@ -6,7 +6,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4528](https://img.shields.io/badge/Exhibitors-4528-00796B) ![Events 468](https://img.shields.io/badge/Events-468-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
+[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4528](https://img.shields.io/badge/Exhibitors-4528-00796B) ![Events 463](https://img.shields.io/badge/Events-463-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
 
 | 時間帯 | スキル | 用途 |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ X-Humanoid **10535** → Noetix **12335** → LimX **12913** → Unitree **13331
 
 ![CES 2027 出展者マップ](assets/exhibitor-map.jpg)
 
-[出展者 4,528件](ces-exhibitor-guide/data/exhibitors.md)のうち、ブースまたは部屋番号が未定（**TBA**）のものは 21件、`voice-ai` タグ付きは 45社です。[イベント 468件](ces-side-events/data/events.md)の内訳はラスベガス 393件、ベイエリア 75件です。
+[出展者 4,528件](ces-exhibitor-guide/data/exhibitors.md)のうち、ブースまたは部屋番号が未定（**TBA**）のものは 21件、`voice-ai` タグ付きは 45社です。[イベント 463件](ces-side-events/data/events.md)の内訳はラスベガス 388件、ベイエリア 75件です。
 
 2026-12-29 時点の[CES 公式ディレクトリ](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)に掲載された全 4,527 社に加え、Kyocera ブース内の Engineered Arts を手動で追加しました。
 

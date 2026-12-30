@@ -6,7 +6,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4528](https://img.shields.io/badge/Exhibitors-4528-00796B) ![Events 468](https://img.shields.io/badge/Events-468-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
+[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4528](https://img.shields.io/badge/Exhibitors-4528-00796B) ![Events 463](https://img.shields.io/badge/Events-463-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
 
 | 시간대 | 스킬 | 기능 |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ X-Humanoid **10535** → Noetix **12335** → LimX **12913** → Unitree **13331
 
 ![CES 2027 참가사 지도](assets/exhibitor-map.jpg)
 
-[참가사 4,528건](ces-exhibitor-guide/data/exhibitors.md) 중 부스나 방 번호가 미정(**TBA**)인 항목은 21건이며 `voice-ai` 태그가 붙은 곳은 45개사입니다. [행사 468건](ces-side-events/data/events.md)은 라스베이거스 393건과 베이 지역 75건입니다.
+[참가사 4,528건](ces-exhibitor-guide/data/exhibitors.md) 중 부스나 방 번호가 미정(**TBA**)인 항목은 21건이며 `voice-ai` 태그가 붙은 곳은 45개사입니다. [행사 463건](ces-side-events/data/events.md)은 라스베이거스 388건과 베이 지역 75건입니다.
 
 2026-12-29 기준 [CES 공식 디렉터리](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)에 등재된 4,527개사를 모두 수록하고 Kyocera 부스 내의 Engineered Arts를 별도로 추가했습니다.
 

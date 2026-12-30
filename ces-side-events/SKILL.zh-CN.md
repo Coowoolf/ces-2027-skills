@@ -13,7 +13,7 @@ description: 查找拉斯维加斯 CES 派对、酒会、晚宴与报名链接�
 
 **禁止将 `exhibitors.json` 或 `events.json` 整文件读入上下文或内存。** 仅读取记录数组之前的头部元数据（`edition`、`last_updated`、`sources`、`coverage`）。查询一律用命令行过滤。没有 shell 时用文件检索或 grep 工具搜索 [data/events.md](data/events.md)。
 
-CES 2027 · 2026-12-29 · 4,528 条展商记录 · 21 条 TBA · 45 家 voice-ai · 468 场活动
+CES 2027 · 2026-12-29 · 4,528 条展商记录 · 21 条 TBA · 45 家 voice-ai · 463 场活动
 
 ## 核对日期与入场条件
 
