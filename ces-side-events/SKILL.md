@@ -13,7 +13,7 @@ Resolve every `data/` path from the directory containing this SKILL.md, regardle
 
 **Never read all of `exhibitors.json` or `events.json` into context or memory.** Inspect only header metadata before the record array (`edition`, `last_updated`, `sources`, `coverage`). Always filter records on the command line. Without a shell, use file search or a grep tool on [data/events.md](data/events.md).
 
-CES 2027 · 2026-12-29 · 4,373 exhibitors · 286 TBA · 45 voice-ai · 454 events
+CES 2027 · 2026-12-29 · 4,528 exhibitors · 21 TBA · 45 voice-ai · 468 events
 
 ## Check dates and admission
 
@@ -68,6 +68,7 @@ PYTHON
 
 ## Build a shortlist
 
+- Never surface events that are confirmed canceled by the organizer. If a record's notes say it was canceled, exclude it and, when relevant, tell the user it was canceled.
 - Respect the budget. Keep `unknown` separate from `free` and `paid`. For `application` and `invite-only`, check `notes` for prices. Flag approvals, invitations, waitlists and sellouts. Never assume registration or drinks are guaranteed.
 - Compare event links, hosts and times. Group aliases, preserve distinct sessions and flag conflicts. Shared calendars alone cannot identify duplicates.
 - Sort by `date` and `start_time_24h`, nulls last. Display original `time`. Check overnight end dates and daily hours. Flag overlaps and allow travel from the last booth or prior event. Never infer undisclosed addresses.

@@ -13,11 +13,13 @@ description: CES 참가사를 찾고 국가나 주제별로 부스를 필터링�
 
 **`exhibitors.json` 또는 `events.json` 전체를 컨텍스트나 메모리에 읽어 들이지 마세요.** 레코드 배열 앞의 헤더 메타데이터(`edition`, `last_updated`, `sources`, `coverage`)만 확인하세요. 조회 시 항상 명령줄에서 필터링하세요. 셸이 없으면 파일 검색이나 grep 도구로 [data/exhibitors.md](data/exhibitors.md)를 검색하세요.
 
-CES 2027 · 2026-12-29 · 참가사 4,528건 · TBA 21건 · voice-ai 45개사 · 행사 454건
+CES 2027 · 2026-12-29 · 참가사 4,528건 · TBA 21건 · voice-ai 45개사 · 행사 468건
 
 ## 부스 검색
 
 2026-12-29 기준 [공식 디렉터리](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)에 등재된 4,527개사를 모두 수록하고 Kyocera 부스 내의 Engineered Arts를 별도로 추가했습니다.
+
+여러 기업이 참여하는 공동관에는 하나의 부스 번호가 배정되기도 합니다. 예를 들어 50871번 부스에는 15개사가 참여합니다. 부스 번호가 같아도 데이터 오류가 아니므로 행사장과 전시홀을 확인해 원하는 기업을 찾으세요.
 
 **Dreame(追觅)는 어디에 있나요?** CES 공식 공개 명단에는 없습니다. [specslib](https://specslib.com/en/news/dreame-ces-2027-return-meeting-room-jd-funding-2026/) 보도에 따르면 Venetian Expo 3층 Murano 3201A에서 예약제로 비공개 미팅을 진행합니다. 언론 보도이며 공식 명단에서 확인된 정보는 아닙니다.
 

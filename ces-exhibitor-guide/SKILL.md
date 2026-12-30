@@ -13,11 +13,13 @@ Resolve every `data/` path from the directory containing this SKILL.md, regardle
 
 **Never read all of `exhibitors.json` or `events.json` into context or memory.** Inspect only header metadata before the record array (`edition`, `last_updated`, `sources`, `coverage`). Always filter records on the command line. Without a shell, use file search or a grep tool on [data/exhibitors.md](data/exhibitors.md).
 
-CES 2027 · 2026-12-29 · 4,528 exhibitors · 21 TBA · 45 voice-ai · 454 events
+CES 2027 · 2026-12-29 · 4,528 exhibitors · 21 TBA · 45 voice-ai · 468 events
 
 ## Find a booth
 
 The guide includes all 4,527 exhibitors in the [official directory](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm) as of 2026-12-29 and one manual entry for Engineered Arts inside Kyocera’s booth.
+
+Some booth numbers are shared pavilions that host many companies — for example, booth 50871 hosts 15 companies. A shared booth number is not a data error; check the venue and hall to find the right company.
 
 **Where is Dreame?** Dreame is absent from the public CES directory. [specslib](https://specslib.com/en/news/dreame-ces-2027-return-meeting-room-jd-funding-2026/) reports private, appointment-only meetings in Murano 3201A, Venetian Expo Level 3. This is a media report. The official directory does not confirm the room.
 

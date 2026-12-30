@@ -6,7 +6,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4528](https://img.shields.io/badge/Exhibitors-4528-00796B) ![Events 454](https://img.shields.io/badge/Events-454-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
+[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4528](https://img.shields.io/badge/Exhibitors-4528-00796B) ![Events 468](https://img.shields.io/badge/Events-468-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
 
 | 时段 | 技能 | 用途 |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ X-Humanoid **10535** → Noetix **12335** → LimX **12913** → Unitree **13331
 
 ![CES 2027 展商地图](assets/exhibitor-map.jpg)
 
-[4,528 条展商记录](ces-exhibitor-guide/data/exhibitors.md)中，21 条展位或房间号待定（**TBA**），45 家带有 `voice-ai` 标签。[454 场活动](ces-side-events/data/events.md)覆盖拉斯维加斯（379 场）与湾区（75 场）。
+[4,528 条展商记录](ces-exhibitor-guide/data/exhibitors.md)中，21 条展位或房间号待定（**TBA**），45 家带有 `voice-ai` 标签。[468 场活动](ces-side-events/data/events.md)覆盖拉斯维加斯（393 场）与湾区（75 场）。
 
 指南收录了 2026-12-29 [CES 官方目录](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)中的全部 4,527 家展商，另人工补录了位于 Kyocera 展位内的 Engineered Arts。
 

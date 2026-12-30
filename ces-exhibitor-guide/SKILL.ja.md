@@ -13,11 +13,13 @@ description: CES の出展者を検索し、国やテーマでブースを絞り
 
 **`exhibitors.json` と `events.json` は全体をコンテキストやメモリに読み込まないでください。** レコード配列より前のヘッダー情報（`edition`、`last_updated`、`sources`、`coverage`）だけを確認します。検索には必ずコマンドラインのフィルターを使い、シェルがない場合はファイル検索や grep ツールで [data/exhibitors.md](data/exhibitors.md) を検索します。
 
-CES 2027 · 2026-12-29 · 出展者 4,528件 · TBA 21件 · voice-ai 45社 · イベント 454件
+CES 2027 · 2026-12-29 · 出展者 4,528件 · TBA 21件 · voice-ai 45社 · イベント 468件
 
 ## ブース検索
 
 2026-12-29 時点の[公式ディレクトリ](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)に掲載された全 4,527 社に加え、Kyocera ブース内の Engineered Arts を手動で追加しました。
+
+複数の企業が出展する共同パビリオンには、共通のブース番号が割り当てられることがあります。例えば、ブース 50871 には 15 社が出展します。番号の共有はデータの誤りではありません。会場とホールを確認して目的の企業を探してください。
 
 **Dreame（追觅）はどこですか？** CES 公式公開ディレクトリに掲載はありません。[specslib](https://specslib.com/en/news/dreame-ces-2027-return-meeting-room-jd-funding-2026/) によると、Venetian Expo 3階の個室 Murano 3201A で完全予約制の非公開商談を行います。これは報道に基づく情報で、公式ディレクトリでは確認されていません。
 

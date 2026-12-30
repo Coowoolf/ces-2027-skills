@@ -13,11 +13,13 @@ description: 查找 CES 展商，按国家或主题筛选展位并规划参观�
 
 **禁止将 `exhibitors.json` 或 `events.json` 整文件读入上下文或内存。** 仅读取记录数组之前的头部元数据（`edition`、`last_updated`、`sources`、`coverage`）。查询一律用命令行过滤。没有 shell 时用文件检索或 grep 工具搜索 [data/exhibitors.md](data/exhibitors.md)。
 
-CES 2027 · 2026-12-29 · 4,528 条展商记录 · 21 条 TBA · 45 家 voice-ai · 454 场活动
+CES 2027 · 2026-12-29 · 4,528 条展商记录 · 21 条 TBA · 45 家 voice-ai · 468 场活动
 
 ## 查找展位
 
 指南收录了 2026-12-29 [官方目录](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm)中的全部 4,527 家展商，另人工补录了位于 Kyocera 展位内的 Engineered Arts。
+
+有些展位号对应多家企业共用的联合展区，例如 50871 号展位有 15 家企业参展。多家企业共用展位号并非数据错误，请核对场馆和展厅，找到目标企业。
 
 **追觅（Dreame）在哪里？** CES 官方公开目录未列出追觅。据 [specslib](https://specslib.com/en/news/dreame-ces-2027-return-meeting-room-jd-funding-2026/) 报道，追觅改在 Venetian Expo L3 Murano 3201A 私人会议室预约闭门参展。**媒体报道、非官方目录信息。**
 

@@ -6,7 +6,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md) | [日本語](README.ja.md)
 
-[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4528](https://img.shields.io/badge/Exhibitors-4528-00796B) ![Events 454](https://img.shields.io/badge/Events-454-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
+[![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE) ![Skills 2](https://img.shields.io/badge/Skills-2-purple) ![Exhibitors 4528](https://img.shields.io/badge/Exhibitors-4528-00796B) ![Events 468](https://img.shields.io/badge/Events-468-D35400) ![CES 2027 Jan 6–9](https://img.shields.io/badge/CES_2027-Jan_6%E2%80%939-174EA6)
 
 | When | Skill | What it does |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ The first two overlap from **18:30 to 19:00**. Leave the happy hour early if you
 
 ![CES 2027 exhibitor map](assets/exhibitor-map.jpg)
 
-[4,528 exhibitor listings](ces-exhibitor-guide/data/exhibitors.md) include 21 with booth or room numbers **TBA** and 45 tagged `voice-ai`. The [454 events](ces-side-events/data/events.md) cover Las Vegas (379) and the Bay Area (75).
+[4,528 exhibitor listings](ces-exhibitor-guide/data/exhibitors.md) include 21 with booth or room numbers **TBA** and 45 tagged `voice-ai`. The [468 events](ces-side-events/data/events.md) cover Las Vegas (393) and the Bay Area (75).
 
 The guide includes all 4,527 exhibitors in the [official CES directory](https://exhibitors.ces.tech/8_0/explore/exhibitor-gallery.cfm) as of 2026-12-29 and one manual entry for Engineered Arts inside Kyocera’s booth.
 

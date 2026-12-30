@@ -1,6 +1,6 @@
 {
   "edition": 2027,
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "sources": [
     "https://luma.com/las-vegas",
     "https://luma.com/ces",
@@ -12,8 +12,8 @@
     "CES 2027 After Party & Side Events community sheet (curated by MonteCristo1225)",
     "Public organizer, ticketing and event listing pages linked in rsvp_url"
   ],
-  "coverage": "454 listings by local start date. Las Vegas has 379 events from January 4–9, 2027. Silicon Valley includes 19 pre-CES and 56 post-CES events across the Bay Area from December 27, 2026 through January 15, 2027. Coverage is partial. Some links lead to calendars or organizer pages. One canceled event is flagged in the listings.",
-  "count": 454,
+  "coverage": "468 listings by local start date. Las Vegas has 393 events from January 4–9, 2027. Silicon Valley includes 19 pre-CES and 56 post-CES events across the Bay Area from December 27, 2026 through January 15, 2027. Coverage is partial. Some links lead to calendars or organizer pages.",
+  "count": 468,
   "timezone": "America/Los_Angeles",
   "window": [
     "2026-12-27",
@@ -1374,6 +1374,36 @@
       "start_time_24h": "07:00"
     },
     {
+      "name": "CES Early Risers | Sovereign AI, Demystified",
+      "date": "2027-01-06",
+      "time": "07:00 – 09:00",
+      "venue": "101 Convention Center Dr",
+      "organizer": "Agentics Foundation",
+      "category": "meetup",
+      "cost": "application",
+      "rsvp_url": "https://luma.com/agentics-jcql",
+      "source": "luma",
+      "notes": "Approval required",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "07:00"
+    },
+    {
+      "name": "CES Sunrise Runners Club · Strip Run & Walk",
+      "date": "2027-01-06",
+      "time": "07:10 – 07:50",
+      "venue": "Park MGM, 3770 S Las Vegas Blvd, Las Vegas, NV 89109",
+      "organizer": "Agentics Foundation",
+      "category": "meetup",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/agentics-jfzm",
+      "source": "luma",
+      "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "07:10"
+    },
+    {
       "name": "CES 2027: Beyond the Prompt (SBD Automotive Executive Breakfast)",
       "date": "2027-01-06",
       "time": "07:45 – 09:30",
@@ -1612,6 +1642,21 @@
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "10:30"
+    },
+    {
+      "name": "CES Keynote Coffee Walk",
+      "date": "2027-01-06",
+      "time": "10:35 – 11:15",
+      "venue": "The Venetian Las Vegas",
+      "organizer": "Agentics Foundation",
+      "category": "coffee",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/agentics-o9w4",
+      "source": "luma",
+      "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "10:35"
     },
     {
       "name": "Beyond the pilot: AI in the physical economy (Economist Enterprise)",
@@ -1959,6 +2004,21 @@
       "start_time_24h": "16:00"
     },
     {
+      "name": "CES Founders & Friends · Topgolf Team Challenge",
+      "date": "2027-01-06",
+      "time": "16:00 – 17:30",
+      "venue": "Topgolf Las Vegas, 4627 Koval Ln, Las Vegas, NV 89109",
+      "organizer": "Agentics Foundation",
+      "category": "mixer",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/agentics-0bbn",
+      "source": "luma",
+      "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "16:00"
+    },
+    {
       "name": "She Runs It at CES: Make AI Your Colleague, Not Your Competitor",
       "date": "2027-01-06",
       "time": "16:30 – 17:30",
@@ -2169,6 +2229,21 @@
       "start_time_24h": "17:30"
     },
     {
+      "name": "CES 2027 Founders Night",
+      "date": "2027-01-06",
+      "time": "17:30 – 22:30",
+      "venue": "unknown",
+      "organizer": "Chris Ma",
+      "category": "meetup",
+      "cost": "paid",
+      "rsvp_url": "https://luma.com/2o23u0j7",
+      "source": "luma",
+      "notes": "Approval required. Location shared after registration or confirmation",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "17:30"
+    },
+    {
       "name": "TEAL Day 1 Suite Party",
       "date": "2027-01-06",
       "time": "18:00",
@@ -2191,7 +2266,7 @@
       "organizer": "Xumo",
       "category": "reception",
       "cost": "invite-only",
-      "rsvp_url": "https://www.stg.xumo.com/events/ces",
+      "rsvp_url": "https://www.xumo.com/events/ces",
       "source": "community-sheet",
       "notes": "Invitation required",
       "location_area": "Las Vegas",
@@ -2457,21 +2532,6 @@
       "start_time_24h": "18:00"
     },
     {
-      "name": "CES 2027 Founders Night",
-      "date": "2027-01-06",
-      "time": "18:00 – 22:30",
-      "venue": "unknown",
-      "organizer": "Chris Ma",
-      "category": "meetup",
-      "cost": "paid",
-      "rsvp_url": "https://luma.com/2o23u0j7",
-      "source": "luma",
-      "notes": "Approval required. Location shared after registration or confirmation",
-      "location_area": "Las Vegas",
-      "phase": "ces-week",
-      "start_time_24h": "18:00"
-    },
-    {
       "name": "New Friendship Tech x FR8QU8NCY VIP Mixer at CES 2027",
       "date": "2027-01-06",
       "time": "18:00 – 23:00",
@@ -2673,6 +2733,21 @@
       ]
     },
     {
+      "name": "Bonjour Future: CES Second Edition",
+      "date": "2027-01-06",
+      "time": "18:30 – 21:30",
+      "venue": "Treasure Island TI Las Vegas Hotel – Handwritten Collection",
+      "organizer": "unknown",
+      "category": "reception",
+      "cost": "application",
+      "rsvp_url": "https://luma.com/monndwpg",
+      "source": "luma",
+      "notes": "Organizer describes the event as invite-only. Luma lists it as free with approval.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "18:30"
+    },
+    {
       "name": "CES After Hours: 50+ Product Fast Pitches in 100 Minutes",
       "date": "2027-01-06",
       "time": "18:40 – 22:00",
@@ -2839,6 +2914,21 @@
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "19:30"
+    },
+    {
+      "name": "CES Sightseeing Walk at the Bellagio Fountains",
+      "date": "2027-01-06",
+      "time": "19:45 – 20:30",
+      "venue": "Fountains of Bellagio",
+      "organizer": "Agentics Foundation",
+      "category": "tour",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/agentics-dbvq",
+      "source": "luma",
+      "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "19:45"
     },
     {
       "name": "BRAVE Dinner at Zero Bond",
@@ -3241,6 +3331,21 @@
       "rsvp_url": "https://lbb.clandestine-events.com/ces/events/",
       "source": "community-sheet",
       "notes": "Invitation required. Calendar link. Search by title",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "07:00"
+    },
+    {
+      "name": "CES Early Risers | Build AI That Remembers—and Proves It",
+      "date": "2027-01-07",
+      "time": "07:00 – 09:00",
+      "venue": "101 Convention Center Dr",
+      "organizer": "Agentics Foundation",
+      "category": "meetup",
+      "cost": "application",
+      "rsvp_url": "https://luma.com/agentics-mxzq",
+      "source": "luma",
+      "notes": "Approval required",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "07:00"
@@ -3699,6 +3804,21 @@
       "start_time_24h": "12:00"
     },
     {
+      "name": "CES Nerd Herd · Physical AI Walk & Talk",
+      "date": "2027-01-07",
+      "time": "12:10 – 12:55",
+      "venue": "101 Convention Center Dr",
+      "organizer": "Agentics Foundation",
+      "category": "meetup",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/agentics-l4bz",
+      "source": "luma",
+      "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "12:10"
+    },
+    {
       "name": "Global Hardware Festival in Las Vegas 2027",
       "date": "2027-01-07",
       "time": "13:00 – 22:00",
@@ -4080,25 +4200,13 @@
       "cost": "free",
       "rsvp_url": "https://luma.com/8ny8jkl7",
       "source": "luma",
-      "notes": "unknown",
+      "notes": "RSVP required. Also listed on the community calendar at https://lbb.clandestine-events.com/ces/events/ (search by title).",
       "location_area": "Las Vegas",
       "phase": "ces-week",
-      "start_time_24h": "17:00"
-    },
-    {
-      "name": "TRIUM, NYU Stern, LSE and HEC Alumni Meetup",
-      "date": "2027-01-07",
-      "time": "17:00 – 19:00",
-      "venue": "unknown",
-      "organizer": "Dennis Sponer",
-      "category": "meetup",
-      "cost": "free",
-      "rsvp_url": "https://lbb.clandestine-events.com/ces/events/",
-      "source": "community-sheet",
-      "notes": "RSVP required. Calendar link. Search by title",
-      "location_area": "Las Vegas",
-      "phase": "ces-week",
-      "start_time_24h": "17:00"
+      "start_time_24h": "17:00",
+      "alt_names": [
+        "TRIUM, NYU Stern, LSE and HEC Alumni Meetup"
+      ]
     },
     {
       "name": "LevelUp: A Night to Elevate Startups",
@@ -4159,6 +4267,21 @@
       "rsvp_url": "https://www.orbbec.com/apply-to-join-orbbec-ces-2027-reception/",
       "source": "orbbec.com",
       "notes": "Free with approval. Choose January 6 or 7 when applying.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "17:00"
+    },
+    {
+      "name": "CES Singles Mixer · High Roller Walk (21+)",
+      "date": "2027-01-07",
+      "time": "17:00 – 17:45",
+      "venue": "High Roller",
+      "organizer": "Agentics Foundation",
+      "category": "mixer",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/agentics-otp8",
+      "source": "luma",
+      "notes": "unknown",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "17:00"
@@ -4294,21 +4417,6 @@
       "rsvp_url": "https://luma.com/592hdzh3",
       "source": "luma",
       "notes": "Approval required",
-      "location_area": "Las Vegas",
-      "phase": "ces-week",
-      "start_time_24h": "18:00"
-    },
-    {
-      "name": "Polymath Industry Happy Hour",
-      "date": "2027-01-07",
-      "time": "18:00 – 20:00",
-      "venue": "Solo Lounge, Fontainebleau Las Vegas",
-      "organizer": "Polymath Robotics",
-      "category": "reception",
-      "cost": "free",
-      "rsvp_url": "https://cespartylist.com/event/polymath-industry-happy-hour/",
-      "source": "colinyao.com/ces",
-      "notes": "Canceled by the organizer. Do not schedule.",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "18:00"
@@ -4980,6 +5088,21 @@
       "start_time_24h": "20:30"
     },
     {
+      "name": "CES Founders Poker Night · Points-Only Hold'em (21+)",
+      "date": "2027-01-07",
+      "time": "20:45 – 22:00",
+      "venue": "Park MGM, 3770 S Las Vegas Blvd, Las Vegas, NV 89109",
+      "organizer": "Agentics Foundation",
+      "category": "meetup",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/agentics-37co",
+      "source": "luma",
+      "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "20:45"
+    },
+    {
       "name": "Tech Single's Lifestyle Event During CES",
       "date": "2027-01-07",
       "time": "21:00 – 23:00",
@@ -5125,6 +5248,21 @@
       "rsvp_url": "https://cespartylist.com/",
       "source": "community-sheet",
       "notes": "Invitation required. Calendar link. Search by title",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "07:00"
+    },
+    {
+      "name": "CES Early Risers | Stop Renting Intelligence. Start Owning It.",
+      "date": "2027-01-08",
+      "time": "07:00 – 09:00",
+      "venue": "101 Convention Center Dr",
+      "organizer": "Agentics Foundation",
+      "category": "meetup",
+      "cost": "application",
+      "rsvp_url": "https://luma.com/agentics-fabz",
+      "source": "luma",
+      "notes": "Approval required",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "07:00"
@@ -5320,12 +5458,27 @@
       "organizer": "unknown",
       "category": "coffee",
       "cost": "unknown",
-      "rsvp_url": "unknown",
+      "rsvp_url": "https://lu.ma/m4e1ytl5",
       "source": "colinyao.com/ces",
       "notes": "unknown",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "12:00"
+    },
+    {
+      "name": "CES Startup Lunch Swap at The Venetian",
+      "date": "2027-01-08",
+      "time": "12:15 – 13:15",
+      "venue": "The Venetian Las Vegas",
+      "organizer": "Agentics Foundation",
+      "category": "meetup",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/agentics-cgbg",
+      "source": "luma",
+      "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "12:15"
     },
     {
       "name": "Meet Korea's Next Movers: 1:1 Private Meetings with Hwaseong Startups",
@@ -5421,7 +5574,7 @@
       "name": "CES 2027 Afterparty & Demo Day (EPIC Connector)",
       "date": "2027-01-08",
       "time": "15:00 – 17:30",
-      "venue": "Las Vegas Strip",
+      "venue": "2917 W Washington Ave, Las Vegas, NV 89107, USA",
       "organizer": "EPIC Connector, Winni Chen, Walnut AI, Ruiwen Chen, Shiyin Hong",
       "category": "party",
       "cost": "application",
@@ -5434,6 +5587,21 @@
       "alt_names": [
         "CES 2027 Afterparty&Demo Day"
       ]
+    },
+    {
+      "name": "CES Wolfpack Photo Hunt · The Hangover Challenge",
+      "date": "2027-01-08",
+      "time": "15:00 – 16:00",
+      "venue": "The Forum Shops at Caesars, 3500 S Las Vegas Blvd, Las Vegas, NV 89109",
+      "organizer": "Agentics Foundation",
+      "category": "meetup",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/agentics-0ywf",
+      "source": "luma",
+      "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "15:00"
     },
     {
       "name": "CES Foundry Closing Celebration, sponsored by Napster",
@@ -5506,6 +5674,21 @@
       "rsvp_url": "https://confs.ai/events/vegas/hardware-agents-exclusive-founder-gathering-jan-2027",
       "source": "confs.ai",
       "notes": "Free with approval or invitation. About 50 guests.",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "17:00"
+    },
+    {
+      "name": "CES Party Crew · Westgate Warm-Up (21+)",
+      "date": "2027-01-08",
+      "time": "17:00 – 17:40",
+      "venue": "Westgate Las Vegas Resort Monorail Station",
+      "organizer": "Agentics Foundation",
+      "category": "mixer",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/agentics-98s8",
+      "source": "luma",
+      "notes": "unknown",
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "17:00"
@@ -5877,6 +6060,21 @@
       "start_time_24h": "22:00"
     },
     {
+      "name": "CES Bar Crawl · The LINQ Promenade (21+)",
+      "date": "2027-01-08",
+      "time": "22:00 – 23:30",
+      "venue": "High Roller",
+      "organizer": "Agentics Foundation",
+      "category": "party",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/agentics-w9pb",
+      "source": "luma",
+      "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "22:00"
+    },
+    {
       "name": "PaXini \"Hack Your Reality\" Hackathon Final",
       "date": "2027-01-08",
       "time": "unknown",
@@ -5935,6 +6133,21 @@
       "location_area": "Las Vegas",
       "phase": "ces-week",
       "start_time_24h": "07:45"
+    },
+    {
+      "name": "CES Day-After Brunch · The Hangover Mystery",
+      "date": "2027-01-09",
+      "time": "09:00 – 10:00",
+      "venue": "The LINQ Promenade, 3545 S Las Vegas Blvd, Las Vegas, NV 89109",
+      "organizer": "Agentics Foundation",
+      "category": "breakfast",
+      "cost": "free",
+      "rsvp_url": "https://luma.com/agentics-0k57",
+      "source": "luma",
+      "notes": "unknown",
+      "location_area": "Las Vegas",
+      "phase": "ces-week",
+      "start_time_24h": "09:00"
     },
     {
       "name": "staaake Hangover Closing AI/Tech Power Walk",
